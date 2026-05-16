@@ -1,0 +1,62 @@
+{
+  "students": {
+    "STU-1001": {
+      "name": "Shahzaib Akbar",
+      "department": "Computer Science",
+      "email": "shahzaiakbar@gmail.com",
+      "phone": "00000000000"
+    }
+  },
+  "courses": {
+    "CS101": {
+      "title": "Introduction to Programming",
+      "credit_hours": 3,
+      "department": "Computer Science"
+    },
+    "CS201": {
+      "title": "Data Structures & Algorithms",
+      "credit_hours": 3,
+      "department": "Computer Science"
+    },
+    "CS301": {
+      "title": "Database Systems",
+      "credit_hours": 3,
+      "department": "Computer Science"
+    },
+    "CS401": {
+      "title": "Software Engineering",
+      "credit_hours": 3,
+      "department": "Computer Science"
+    },
+    "CS501": {
+      "title": "Artificial Intelligence",
+      "credit_hours": 3,
+      "department": "Computer Science"
+    },
+    "MATH101": {
+      "title": "Calculus I",
+      "credit_hours": 3,
+      "department": "Mathematics"
+    },
+    "MATH201": {
+      "title": "Linear Algebra",
+      "credit_hours": 3,
+      "department": "Mathematics"
+    },
+    "EE101": {
+      "title": "Circuit Analysis",
+      "credit_hours": 3,
+      "department": "Electrical Engineering"
+    },
+    "BBA101": {
+      "title": "Principles of Management",
+      "credit_hours": 3,
+      "department": "Business Administration"
+    },
+    "ME101": {
+      "title": "Engineering Mechanics",
+      "credit_hours": 3,
+      "department": "Mechanical Engineering"
+    }
+  }
+}
